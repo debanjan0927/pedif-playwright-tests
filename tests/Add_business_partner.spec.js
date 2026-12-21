@@ -1,8 +1,7 @@
 import { test, expect } from '@playwright/test';
 import path from 'path';
 
-const EXCEL_DIR = 'D:/dummy business partner';
-const partnerExcel = path.join(EXCEL_DIR, 'Business_Partner_Import_XRechnung-v2.xlsx');
+const partnerExcel = path.join(__dirname, '..', 'test-data', 'Business_Partner_Import_XRechnung-v2.xlsx');
 
 test.use({
   locale: 'en-US',
